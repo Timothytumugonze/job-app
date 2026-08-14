@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "../Nav.tsx"  ],
+, "../Nav.tsx", "env.local"  ],
   "exclude": ["node_modules"]
 }
